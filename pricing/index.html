@@ -7,98 +7,102 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Pricing · Emberfield Coaching Institute</title>
   <meta name="description" content="Price and what's included in the Certified Life Coach (CLC) Program.">
-  <link rel="preload" href="/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#ffbe4a">
+  <link rel="preload" href="/fonts/sansita-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">
-        <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
-<path d="M2 9c4-3 9 2 13-1s9-2 13 0v5H2z" fill="#2f5d46"/>
-<path d="M2 16c5-2 9 1 13-1s9-1 13 1v5H2z" fill="#6e5238"/>
-<path d="M2 23c4-2 9 1 13-1s9 0 13 1v5H2z" fill="#1d2a24"/>
-</svg>
-        <span class="brand-name">Emberfield<small>Coaching Institute</small></span>
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="10" cy="5" r="3.1" fill="#3b1a36"/><circle cx="22" cy="5" r="3.1" fill="#3b1a36"/><circle cx="4" cy="16" r="3.1" fill="#3b1a36"/><circle cx="28" cy="16" r="3.1" fill="#3b1a36"/><circle cx="10" cy="27" r="3.1" fill="#3b1a36"/><circle cx="22" cy="27" r="3.1" fill="#3b1a36"/><circle cx="16" cy="16" r="6.2" fill="#d23a12"/></svg>
+        <span class="brand-name">Emberfield <span>Coaching Institute</span></span>
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
-        <li><a href="/program/">Program</a></li>
-        <li><a href="/curriculum/">Curriculum</a></li>
-        <li><a href="/pricing/" aria-current="page">Pricing</a></li>
-        <li><a href="/standards/">Standards</a></li>
-        <li><a href="/verify/">Verify a coach</a></li>
-        <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/program/">Program</a></li>
+          <li><a href="/curriculum/">Curriculum</a></li>
+          <li><a href="/pricing/" aria-current="page">Pricing</a></li>
+          <li><a href="/standards/">Standards</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li class="nav-verify"><a href="/verify/">Verify a coach</a></li>
         </ul>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="page-intro wrap">
-      <h1>Pricing</h1>
-      <p class="lede">One program, one price. Everything you need to earn the CLC is included.</p>
-    </section>
-    <div class="wrap page-body">
-      <section class="price-block" id="enroll" aria-labelledby="price-title">
-        <h2 id="price-title">Certified Life Coach (CLC) Program</h2>
-        <p class="price">$197</p>
-        <p class="price-note">Launch price for the first 50 students or the first 3 months. The regular price is $297, or 3 monthly payments of $109.</p>
-        <ul class="checks">
-          <li>All 13 modules: videos, written lessons, demo sessions, quizzes, and practice assignments</li>
-          <li>Practice-client agreement, consent form, and practice log</li>
-          <li>Final exam, with up to 3 attempts</li>
-          <li>Review of your final recorded session by a person, scored against the published rubric</li>
-          <li>One free resubmission if your final session isn't there yet</li>
-          <li>Your CLC certificate, badge, and listing on the Verify a Coach page</li>
-          <li>12 months of access</li>
-        </ul>
-        <div class="actions">
-          <!-- PAYHIP LINK: replace href with the CLC Program checkout link -->
-          <a class="button" href="#">Enroll now</a>
-          <!-- PAYHIP LINK: replace href with the 3-payment checkout link -->
-          <a class="button secondary" href="#">Pay in 3 installments</a>
+    <section class="sky">
+      <div class="wrap price-grid" id="enroll">
+        <div>
+          <h1>One program, one price</h1>
+          <p class="price">$197</p>
+          <p class="price-note">Launch price for the first 50 students or the first 3 months. The regular price is $297, or 3 monthly payments of $109.</p>
+          <div class="actions">
+            <!-- PAYHIP LINK: replace href with the CLC Program checkout link -->
+            <a class="button" href="#">Enroll now</a>
+            <!-- PAYHIP LINK: replace href with the 3-payment checkout link -->
+            <a class="button line" href="#">Pay in 3 installments</a>
+          </div>
         </div>
-      </section>
-      <div class="prose">
-        <h2>Other costs, only if you need them</h2>
-        <div class="table-scroll">
-          <table>
-            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Price</th></tr></thead>
-            <tbody>
-              <tr><td>Extra final-session resubmission, after the first free one</td><td class="num">$49</td></tr>
-              <tr><td>6 more months of access, after the first 12</td><td class="num">$49</td></tr>
-              <tr><td>Credential renewal every 2 years (offered from year 2)</td><td class="num">about $49</td></tr>
-            </tbody>
-          </table>
+        <div class="includes">
+          <h2>Everything you need to earn the CLC</h2>
+          <ul>
+            <li>All 13 modules: videos, written lessons, demo sessions, quizzes, and practice assignments</li>
+            <li>Practice-client agreement, consent form, and practice log</li>
+            <li>Final exam, with up to 3 attempts</li>
+            <li>Review of your final recorded session by a person, scored against the published rubric</li>
+            <li>One free resubmission if your final session isn't there yet</li>
+            <li>Your CLC certificate, badge, and listing on the Verify a Coach page</li>
+            <li>12 months of access</li>
+          </ul>
         </div>
-        <h2>How it compares</h2>
-        <div class="table-scroll">
-          <table>
-            <thead><tr><th scope="col">Type of program</th><th scope="col" class="num">Typical price</th><th scope="col">Does anyone check your coaching?</th></tr></thead>
-            <tbody>
-              <tr><td>Marketplace video courses</td><td class="num">$20–$100</td><td>No</td></tr>
-              <tr><td>Low-cost online certificates</td><td class="num">$100–$600</td><td>Usually not</td></tr>
-              <tr><td>Emberfield CLC Program</td><td class="num">$197–$297</td><td>Yes: 20 logged practice hours and a reviewed recorded session</td></tr>
-              <tr><td>ICF-accredited schools</td><td class="num">$3,000–$12,000+</td><td>Yes, with live classes and mentor coaching</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>If you want an ICF credential, choose an ICF-accredited school. Emberfield is for people who want real skills and a credential clients can check, at a price they can afford.</p>
-        <h2>Refunds</h2>
-        <p>Full refund within 14 days of purchase if you've completed less than 25% of the course. See the <a href="/refunds/">refund policy</a> for details.</p>
-        <p>Not ready to buy? <a href="/free-course/">Start the free mini-course</a>.</p>
       </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="block-head"><h2>How it compares</h2></div>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead><tr><th scope="col">Type of program</th><th scope="col">Typical price</th><th scope="col">Does anyone check your coaching?</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Marketplace video courses</th><td>$20–$100</td><td>No</td></tr>
+              <tr><th scope="row">Low-cost online certificates</th><td>$100–$600</td><td>Usually not</td></tr>
+              <tr class="us"><th scope="row">Emberfield CLC Program</th><td>$197–$297</td><td>Yes: 20 logged practice hours and a reviewed recorded session</td></tr>
+              <tr><th scope="row">ICF-accredited schools</th><td>$3,000–$12,000+</td><td>Yes, with live classes and mentor coaching</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="measure">If you want an ICF credential, choose an ICF-accredited school. Emberfield is for people who want real skills and a credential clients can check, at a price they can afford.</p>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <h2>Other costs, only if you need them</h2>
+      <dl class="costs">
+        <div><dt>Extra final-session resubmission, after the first free one</dt><dd>$49</dd></div>
+        <div><dt>6 more months of access, after the first 12</dt><dd>$49</dd></div>
+        <div><dt>Credential renewal every 2 years (offered from year 2)</dt><dd>about $49</dd></div>
+      </dl>
+      <h2>Refunds</h2>
+      <p>Full refund within 14 days of purchase if you've completed less than 25% of the course. See the <a href="/refunds/">refund policy</a> for details.</p>
+      <h2>Not ready to buy?</h2>
+      <p><a href="/free-course/">Start the free mini-course</a>. It's three short lessons taken from the full program.</p>
     </div>
   </main>
-  <footer class="site-footer on-dark">
+  <footer class="site-footer">
     <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <h2>Emberfield Coaching Institute</h2>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="10" cy="5" r="3.1" fill="#8a5a80"/><circle cx="22" cy="5" r="3.1" fill="#8a5a80"/><circle cx="4" cy="16" r="3.1" fill="#8a5a80"/><circle cx="28" cy="16" r="3.1" fill="#8a5a80"/><circle cx="10" cy="27" r="3.1" fill="#8a5a80"/><circle cx="22" cy="27" r="3.1" fill="#8a5a80"/><circle cx="16" cy="16" r="6.2" fill="#ffbe4a"/></svg>
+          <p class="footer-name">Emberfield Coaching Institute</p>
           <p>Self-paced training for the Certified Life Coach (CLC) credential.</p>
-          <p>Questions: <a href="mailto:jim@twinskeletons.com">jim@twinskeletons.com</a></p>
+          <p><a href="mailto:jim@twinskeletons.com">jim@twinskeletons.com</a></p>
         </div>
         <div>
           <h2>The program</h2>
@@ -107,15 +111,21 @@
             <li><a href="/curriculum/">Curriculum</a></li>
             <li><a href="/pricing/">Pricing</a></li>
             <li><a href="/free-course/">Free mini-course</a></li>
+            <li><a href="/faq/">Questions</a></li>
           </ul>
         </div>
         <div>
-          <h2>Trust and policies</h2>
+          <h2>For clients</h2>
           <ul>
+            <li><a href="/verify/">Verify a coach</a></li>
             <li><a href="/standards/">CLC standards</a></li>
             <li><a href="/standards/#ethics">Code of ethics</a></li>
             <li><a href="/standards/#complaints">Raise a concern</a></li>
-            <li><a href="/verify/">Verify a coach</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Policies</h2>
+          <ul>
             <li><a href="/terms/">Terms</a></li>
             <li><a href="/privacy/">Privacy</a></li>
             <li><a href="/refunds/">Refunds</a></li>

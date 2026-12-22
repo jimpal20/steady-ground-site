@@ -7,41 +7,42 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Terms of use · Emberfield Coaching Institute</title>
   <meta name="description" content="Terms of use for Emberfield Coaching Institute and the CLC Program.">
-  <link rel="preload" href="/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#ffbe4a">
+  <link rel="preload" href="/fonts/sansita-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/alegreya-sans-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">
-        <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
-<path d="M2 9c4-3 9 2 13-1s9-2 13 0v5H2z" fill="#2f5d46"/>
-<path d="M2 16c5-2 9 1 13-1s9-1 13 1v5H2z" fill="#6e5238"/>
-<path d="M2 23c4-2 9 1 13-1s9 0 13 1v5H2z" fill="#1d2a24"/>
-</svg>
-        <span class="brand-name">Emberfield<small>Coaching Institute</small></span>
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="10" cy="5" r="3.1" fill="#3b1a36"/><circle cx="22" cy="5" r="3.1" fill="#3b1a36"/><circle cx="4" cy="16" r="3.1" fill="#3b1a36"/><circle cx="28" cy="16" r="3.1" fill="#3b1a36"/><circle cx="10" cy="27" r="3.1" fill="#3b1a36"/><circle cx="22" cy="27" r="3.1" fill="#3b1a36"/><circle cx="16" cy="16" r="6.2" fill="#d23a12"/></svg>
+        <span class="brand-name">Emberfield <span>Coaching Institute</span></span>
       </a>
-      <nav class="site-nav" aria-label="Main">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
-        <li><a href="/program/">Program</a></li>
-        <li><a href="/curriculum/">Curriculum</a></li>
-        <li><a href="/pricing/">Pricing</a></li>
-        <li><a href="/standards/">Standards</a></li>
-        <li><a href="/verify/">Verify a coach</a></li>
-        <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/program/">Program</a></li>
+          <li><a href="/curriculum/">Curriculum</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/standards/">Standards</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li class="nav-verify"><a href="/verify/">Verify a coach</a></li>
         </ul>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="page-intro wrap">
-      <h1>Terms of use</h1>
-      <p class="lede">Effective December 21, 2026. These terms cover this website, the free mini-course, and the CLC Program. Emberfield Coaching Institute is a business name of Twin Skeletons LLC ("we," "us").</p>
+    <section class="sky">
+      <div class="wrap sky-inner">
+        <h1>Terms of use</h1>
+        <p class="lede">Effective December 21, 2026. These terms cover this website, the free mini-course, and the CLC Program. Emberfield Coaching Institute is a business name of Twin Skeletons LLC ("we," "us").</p>
+      </div>
     </section>
-    <div class="wrap page-body">
-      <div class="prose">
+    <div class="wrap doc">
         <h2>Your course access</h2>
         <ul>
           <li>When you buy the CLC Program, you get 12 months of personal access to the course. You can buy 6 more months for $49.</li>
@@ -67,16 +68,16 @@
         <p>We may update these terms. When we do, we'll change the effective date above. Changes don't reduce the access you already paid for.</p>
         <h2>Contact</h2>
         <p>Twin Skeletons LLC, doing business as Emberfield Coaching Institute. Email <a href="mailto:jim@twinskeletons.com">jim@twinskeletons.com</a>.</p>
-      </div>
     </div>
   </main>
-  <footer class="site-footer on-dark">
+  <footer class="site-footer">
     <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <h2>Emberfield Coaching Institute</h2>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="10" cy="5" r="3.1" fill="#8a5a80"/><circle cx="22" cy="5" r="3.1" fill="#8a5a80"/><circle cx="4" cy="16" r="3.1" fill="#8a5a80"/><circle cx="28" cy="16" r="3.1" fill="#8a5a80"/><circle cx="10" cy="27" r="3.1" fill="#8a5a80"/><circle cx="22" cy="27" r="3.1" fill="#8a5a80"/><circle cx="16" cy="16" r="6.2" fill="#ffbe4a"/></svg>
+          <p class="footer-name">Emberfield Coaching Institute</p>
           <p>Self-paced training for the Certified Life Coach (CLC) credential.</p>
-          <p>Questions: <a href="mailto:jim@twinskeletons.com">jim@twinskeletons.com</a></p>
+          <p><a href="mailto:jim@twinskeletons.com">jim@twinskeletons.com</a></p>
         </div>
         <div>
           <h2>The program</h2>
@@ -85,15 +86,21 @@
             <li><a href="/curriculum/">Curriculum</a></li>
             <li><a href="/pricing/">Pricing</a></li>
             <li><a href="/free-course/">Free mini-course</a></li>
+            <li><a href="/faq/">Questions</a></li>
           </ul>
         </div>
         <div>
-          <h2>Trust and policies</h2>
+          <h2>For clients</h2>
           <ul>
+            <li><a href="/verify/">Verify a coach</a></li>
             <li><a href="/standards/">CLC standards</a></li>
             <li><a href="/standards/#ethics">Code of ethics</a></li>
             <li><a href="/standards/#complaints">Raise a concern</a></li>
-            <li><a href="/verify/">Verify a coach</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Policies</h2>
+          <ul>
             <li><a href="/terms/">Terms</a></li>
             <li><a href="/privacy/">Privacy</a></li>
             <li><a href="/refunds/">Refunds</a></li>

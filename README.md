@@ -1,6 +1,6 @@
 # Emberfield Coaching Institute: website
 
-The public marketing site for Emberfield Coaching Institute and the Certified Life Coach (CLC) credential. It's plain HTML and CSS with no build step, served by GitHub Pages.
+The public marketing site for Emberfield Coaching Institute and the Certified Life Coach (CLC) credential. It's plain HTML and CSS, plus two small scripts, with no build step, served by GitHub Pages.
 
 The course, exam, and business plan are **not** here. They live in a separate private repository. Never copy the final exam, the reviewer guide, quiz answers, or module lessons into this repository.
 
@@ -45,6 +45,15 @@ Add one entry to `data/coaches.json`:
 3. Remove the sample record (`ECI-2027-0001`, "Test Coach") from `data/coaches.json`.
 4. Put the real Payhip links in.
 
+## Look
+
+The design comes from the name: a field at dusk with embers still glowing in it.
+
+- **Colors:** plum `#3b1a36`, marigold `#ffbe4a`, ember red `#c9360f`, and white. The full set is at the top of `styles.css`.
+- **Ember field:** the home page shows 57 embers, one for each hour of the program (37 of study, 20 of practice). If the hours change, change the field too.
+- **Logo:** seven coals with the middle one lit. `favicon.svg` is the square version.
+- **Script:** `site.js` runs the phone menu and brightens embers near the pointer. The site still works without it.
+
 ## Fonts
 
-The site uses Young Serif and Public Sans, both under the SIL Open Font License. They are hosted in `fonts/`, so the site loads nothing from other servers.
+The site uses Sansita for headings and Alegreya Sans for text, both under the SIL Open Font License. They are hosted in `fonts/`, so the site loads nothing from other servers.
