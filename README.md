@@ -50,7 +50,7 @@ Add one entry to `data/coaches.json`:
 The design comes from the name: a field at dusk with embers still glowing in it.
 
 - **Colors:** plum `#3b1a36`, marigold `#ffbe4a`, ember red `#c9360f`, and white. The full set is at the top of `styles.css`.
-- **Ember field:** the home page shows 57 embers, one for each hour of the program (37 of study, 20 of practice). If the hours change, change the field too.
+- **Ember field:** the home page shows 38 embers, one for each hour of the program (18 of course work, 20 of practice). The generator draws the field from the measured hours.
 - **Logo:** seven coals with the middle one lit. `favicon.svg` is the square version.
 - **Script:** `site.js` runs the phone menu and brightens embers near the pointer. The site still works without it.
 
