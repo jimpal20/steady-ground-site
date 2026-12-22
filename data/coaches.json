@@ -2,7 +2,7 @@
   "_note": "Public CLC register. Add one object per graduate. Remove the sample record before launch. status: Active, Lapsed, Suspended, or Revoked. showName false lists the ID only.",
   "coaches": [
     {
-      "id": "SGCI-2027-0001",
+      "id": "ECI-2027-0001",
       "name": "Test Coach",
       "showName": true,
       "earned": "2027-01-15",

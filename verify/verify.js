@@ -68,15 +68,15 @@
     var list = (registry && registry.coaches) || [];
     var idQuery = q.toUpperCase().replace(/\s+/g, "");
     var matches;
-    if (/^SGCI-?\d{4}-?\d{4}$/.test(idQuery)) {
-      var norm = idQuery.replace(/^SGCI-?(\d{4})-?(\d{4})$/, "SGCI-$1-$2");
+    if (/^ECI-?\d{4}-?\d{4}$/.test(idQuery)) {
+      var norm = idQuery.replace(/^ECI-?(\d{4})-?(\d{4})$/, "ECI-$1-$2");
       matches = list.filter(function (c) { return c.id.toUpperCase() === norm; });
       if (!matches.length) {
-        message("No coach found with credential ID " + norm + ". Check the ID for typos. If someone gave you this ID and it isn't listed, they don't hold a CLC from Steady Ground.");
+        message("No coach found with credential ID " + norm + ". Check the ID for typos. If someone gave you this ID and it isn't listed, they don't hold a CLC from Emberfield.");
         return;
       }
     } else {
-      if (q.length < 3) { message("Enter at least 3 letters of a name, or a full credential ID such as SGCI-2027-0042."); return; }
+      if (q.length < 3) { message("Enter at least 3 letters of a name, or a full credential ID such as ECI-2027-0042."); return; }
       var lower = q.toLowerCase();
       matches = list.filter(function (c) {
         return c.showName !== false && c.name && c.name.toLowerCase().indexOf(lower) !== -1;

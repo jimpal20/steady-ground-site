@@ -1,6 +1,6 @@
-# Steady Ground Coaching Institute: website
+# Emberfield Coaching Institute: website
 
-The public marketing site for Steady Ground Coaching Institute and the Certified Life Coach (CLC) credential. It's plain HTML and CSS with no build step, served by GitHub Pages.
+The public marketing site for Emberfield Coaching Institute and the Certified Life Coach (CLC) credential. It's plain HTML and CSS with no build step, served by GitHub Pages.
 
 The course, exam, and business plan are **not** here. They live in a separate private repository. Never copy the final exam, the reviewer guide, quiz answers, or module lessons into this repository.
 
@@ -25,7 +25,7 @@ The course, exam, and business plan are **not** here. They live in a separate pr
 Add one entry to `data/coaches.json`:
 
 ```json
-{ "id": "SGCI-2027-0002", "name": "Jane Doe", "showName": true,
+{ "id": "ECI-2027-0002", "name": "Jane Doe", "showName": true,
   "earned": "2027-03-01", "activeThrough": "2029-03-01", "status": "Active" }
 ```
 
@@ -42,7 +42,7 @@ Add one entry to `data/coaches.json`:
 
 1. Change `CNAME` to the new domain, and add its DNS record.
 2. Remove `<meta name="robots" content="noindex, nofollow">` from every page.
-3. Remove the sample record (`SGCI-2027-0001`, "Test Coach") from `data/coaches.json`.
+3. Remove the sample record (`ECI-2027-0001`, "Test Coach") from `data/coaches.json`.
 4. Put the real Payhip links in.
 
 ## Fonts
